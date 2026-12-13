@@ -11,6 +11,9 @@
         }
       }
     },
+    "·" : {
+
+    },
     "„%@“ gelöscht" : {
       "localizations" : {
         "en" : {
@@ -22,6 +25,7 @@
       }
     },
     "„10 Eier vom Markt und bei Rewe 500 g Hackfleisch“" : {
+      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -834,6 +838,16 @@
         }
       }
     },
+    "10 Eier vom **Markt**" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "10 eggs from the **market**"
+          }
+        }
+      }
+    },
     "Abbrechen" : {
       "localizations" : {
         "en" : {
@@ -935,6 +949,7 @@
       }
     },
     "Alle Läden" : {
+      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1134,6 +1149,16 @@
         }
       }
     },
+    "angeheftet" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "pinned"
+          }
+        }
+      }
+    },
     "Angeheftet" : {
       "localizations" : {
         "en" : {
@@ -1290,6 +1315,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Even for new items, Marqet suggests the right store and category, right on your device."
+          }
+        }
+      }
+    },
+    "Auch neue Läden wie %@ – sie werden beim Hinzufügen angelegt." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "New stores like %@ work too – they’re created when you add."
           }
         }
       }
@@ -1523,6 +1558,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "End"
+          }
+        }
+      }
+    },
+    "Bei **Rewe** 500 g Hackfleisch und Zwiebeln" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "At **Rewe** 500 g ground beef and onions"
           }
         }
       }
@@ -1798,6 +1843,16 @@
         }
       }
     },
+    "Deine gespeicherten Filialen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your saved branches"
+          }
+        }
+      }
+    },
     "Deine Kundenkarte, ein Tipp bis zum Barcode an der Kasse." : {
       "localizations" : {
         "en" : {
@@ -1824,16 +1879,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Your lists stay in Apple Reminders. Marqet keeps stores and loyalty cards on this device."
-          }
-        }
-      }
-    },
-    "Deine gespeicherten Filialen" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Your saved branches"
           }
         }
       }
@@ -1940,16 +1985,6 @@
         }
       }
     },
-    "Die Reihenfolge hier ist die Reihenfolge der Cards. Angeheftete Läden bleiben als Card sichtbar, auch ohne Einträge." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "This is the order of the cards. Pinned stores keep their card, even without items."
-          }
-        }
-      }
-    },
     "Die aktuellen Prospekte deiner Läden." : {
       "localizations" : {
         "en" : {
@@ -2038,6 +2073,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "The order here is also the order of your store cards."
+          }
+        }
+      }
+    },
+    "Die Reihenfolge hier ist die Reihenfolge der Cards. Angeheftete Läden bleiben als Card sichtbar, auch ohne Einträge." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This is the order of the cards. Pinned stores keep their card, even without items."
           }
         }
       }
@@ -2159,6 +2204,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "You are here · %lld open"
+          }
+        }
+      }
+    },
+    "Eier" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eggs"
           }
         }
       }
@@ -2884,16 +2939,6 @@
         }
       }
     },
-    "angeheftet" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "pinned"
-          }
-        }
-      }
-    },
     "Gerade ist nichts zu besorgen." : {
       "localizations" : {
         "en" : {
@@ -2993,6 +3038,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Good afternoon"
+          }
+        }
+      }
+    },
+    "Hackfleisch" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ground beef"
           }
         }
       }
@@ -3462,6 +3517,16 @@
         }
       }
     },
+    "Kommt auf die Liste %@: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Goes on the %1$@ list: %2$@"
+          }
+        }
+      }
+    },
     "Kontrollzentrum: „Eintrag hinzufügen“, „Kundenkarte“ und „Einkauf“ – auch für die Aktionstaste." : {
       "localizations" : {
         "en" : {
@@ -3582,6 +3647,16 @@
         }
       }
     },
+    "Kurze Pause – neuer Gedanke" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Short pause – new thought"
+          }
+        }
+      }
+    },
     "KW %lld" : {
       "localizations" : {
         "en" : {
@@ -3643,6 +3718,7 @@
       }
     },
     "Läden mit Einträgen" : {
+      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -3698,6 +3774,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Store Options"
+          }
+        }
+      }
+    },
+    "Läden, die Marqet kennt" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stores Marqet knows"
           }
         }
       }
@@ -4313,7 +4399,18 @@
         }
       }
     },
+    "Nenn dazu den Laden. Marqet sortiert schon beim Sprechen auf deine Listen, zum Beispiel so:" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add where you’ll buy it. Marqet sorts it onto your lists while you speak, like this:"
+          }
+        }
+      }
+    },
     "Nenn einen Laden, und seine Liste erscheint." : {
+      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -4680,6 +4777,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "No store – assign later"
+          }
+        }
+      }
+    },
+    "Ohne Laden landet es auf der Liste von %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Without a store, it goes on the %@ list."
+          }
+        }
+      }
+    },
+    "Ohne Laden landet es dort, wo du es zuletzt gekauft hast, sonst in der Inbox." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Without a store, it goes where you bought it last time, otherwise to the Inbox."
           }
         }
       }
@@ -5084,6 +5201,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Undo"
+          }
+        }
+      }
+    },
+    "Sag einfach, was du brauchst." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Just say what you need."
           }
         }
       }
@@ -6145,6 +6272,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Reset"
+          }
+        }
+      }
+    },
+    "Zwiebeln" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Onions"
           }
         }
       }
